@@ -22,6 +22,8 @@ foreach (Task::STATUS_LABELS as $key => $label) {
 }
 $departmentBars = array_column($headcount, 'total', 'department_name');
 ?>
+<?= View::render('partials/banner', ['heading' => 'Bonjour, ' . $user['name'], 'text' => 'Voici l’activité de l’établissement aujourd’hui.', 'image' => 'equipe.webp']) ?>
+
 <section class="kpi-grid is-auto" aria-label="Indicateurs du jour">
   <a class="kpi-card" href="/staff?status=actif">
     <span class="kpi-label">Effectif actif</span>

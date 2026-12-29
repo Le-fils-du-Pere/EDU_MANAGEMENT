@@ -158,6 +158,7 @@ $router->post('/profile', static fn () => $authController->updateProfile());
 
 // Tableau de bord selon le rôle (EF-30)
 $router->get('/', static fn () => $dashboardController->index());
+$router->get('/presentation', static fn () => $dashboardController->presentation());
 
 // Notifications de l'utilisateur connecté (EF-29)
 $router->get('/notifications', static fn () => $notificationController->index());

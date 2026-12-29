@@ -99,7 +99,7 @@ runTest('View::render() génère le gabarit du tableau de bord sans erreur', sta
     assertTrue(is_file($rootDir . '/views/layout.php'), 'views/layout.php manquant.');
     $html = View::render(
         'dashboard/teaching',
-        [
+        ['user' => ['name' => 'Test'], 
             'title' => 'Test Établissement',
             'staffId' => 0,
             'institution' => $testInstitution,

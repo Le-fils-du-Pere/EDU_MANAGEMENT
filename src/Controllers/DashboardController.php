@@ -42,6 +42,20 @@ final class DashboardController
     }
 
     /**
+     * Vidéo de présentation, réservée aux utilisateurs connectés.
+     */
+    public function presentation(): void
+    {
+        echo View::render('dashboard/presentation', [
+            'title' => 'Présentation',
+            'user' => Auth::viewUser(Auth::requireAuth()),
+            'csrfToken' => Csrf::token(),
+            'flashes' => flash_get(),
+            'currentPath' => '/presentation',
+        ], 'layout');
+    }
+
+    /**
      * @param array<string, mixed> $user
      * @return array<string, mixed>
      */

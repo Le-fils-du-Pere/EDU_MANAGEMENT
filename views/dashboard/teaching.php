@@ -9,8 +9,10 @@ use App\Core\View;
 use App\Models\LessonPlan;
 use App\Models\Task;
 use App\Models\Timetable;
+?>
+<?= View::render('partials/banner', ['heading' => 'Bonjour, ' . $user['name'], 'text' => 'Voici vos cours, vos plans et vos tâches du moment.', 'image' => 'equipe.webp']) ?>
 
-if ($staffId <= 0): ?>
+<?php if ($staffId <= 0): ?>
 <div class="alert alert-warning">
   Votre compte n’est rattaché à aucun dossier du personnel. Contactez l’administrateur pour voir vos cours, vos plans et vos tâches.
 </div>

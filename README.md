@@ -14,7 +14,7 @@ Application web centralisée de pilotage d’un établissement ou centre de form
 
 ```text
 gestion-etablissement/
-  public/           Point d'entrée web (index.php) et feuille de style (assets/css/)
+  public/           Point d'entrée web (index.php) et médias (assets/css, images, videos)
   src/Core/         Configuration, PDO, routeur, vues et utilitaires
   src/Controllers/  Contrôleurs par module
   src/Models/       Modèles PDO par table
@@ -44,6 +44,18 @@ Seul le dossier `public/` est exposé sur le web.
 - Dossier de déploiement `docs/deploiement.md` et guide utilisateur `docs/guide-utilisateur.md` (Prompt 16).
 
 **Reste à faire** : dérouler `docs/recette.md`, publier sur GitHub et Railway, puis suivre les sections 6 et 7 de `docs/deploiement.md`.
+
+## Images et vidéo
+
+| Fichier dans `public/assets/` | Utilisation | Source |
+| --- | --- | --- |
+| `images/connexion.webp` | Page de connexion, écrans larges | Photo Stan Photography, Pexels (34131094) |
+| `images/equipe.webp` | Bandeau du tableau de bord | Affiche EduManager+, recadrée |
+| `images/rapports.webp` | Bandeau des rapports | Photo RDNE, Pexels (7948070) |
+| `images/presentation.webp` | Image d’attente de la vidéo | Extrait du spot |
+| `videos/presentation.mp4` | Page « Présentation » (`/presentation`) | Spot EDU Management, réduit en 1280 × 670, sans la bande des numéros |
+
+Pour remplacer un média, gardez le même nom, le même format et des proportions proches.
 
 ## Test en local
 

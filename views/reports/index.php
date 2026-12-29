@@ -8,6 +8,8 @@ declare(strict_types=1);
 use App\Core\View;
 use App\Models\Report;
 ?>
+<?= View::render('partials/banner', ['heading' => 'Suivre l’activité en chiffres', 'text' => 'Choisissez un rapport et une période, puis imprimez-le ou exportez-le.', 'image' => 'rapports.webp']) ?>
+
 <section class="card" aria-labelledby="report-filter-title">
   <div class="card-header"><h2 id="report-filter-title" class="card-title">Choisir un rapport</h2></div>
 

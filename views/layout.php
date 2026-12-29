@@ -248,6 +248,7 @@ $roleLabel = match (true) {
         <?php if ($currentUser !== null): ?>
           <div class="sidebar-actions">
             <a href="/profile" class="sidebar-action-link">Mon profil</a>
+            <a href="/presentation" class="sidebar-action-link">Présentation</a>
             <form method="post" action="/logout">
               <?php if (!empty($csrfToken)): ?>
                 <input type="hidden" name="csrf_token" value="<?= e($csrfToken) ?>">

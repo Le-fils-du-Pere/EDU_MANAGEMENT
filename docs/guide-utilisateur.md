@@ -23,6 +23,7 @@ Ne communiquez jamais votre mot de passe, même à la direction.
 
 - **Tableau de bord** : chaque chiffre ouvre la liste correspondante.
 - **Notifications** : le nombre à côté du menu indique les messages non lus. « Tout marquer comme lu » le remet à zéro.
+- **Présentation** : une courte vidéo sur l'application.
 - **Mon profil** : pour changer votre téléphone, votre adresse ou votre mot de passe. Les autres informations sont modifiées par l'administration.
 - **Sur téléphone** : touchez « Menu » pour afficher les rubriques.
 - **Déconnexion** : cliquez dessus en quittant un ordinateur partagé. Sinon, la session se ferme après 30 minutes sans activité. Enregistrez donc un long texte avant de faire une pause.

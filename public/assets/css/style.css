@@ -594,6 +594,58 @@ a.kpi-card:hover {
   }
 }
 
+/* Bandeau illustré et vidéo de présentation */
+.banner {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: var(--color-navy);
+  border-radius: var(--radius);
+  color: #E2EAF4;
+  overflow: hidden;
+}
+
+.banner-text {
+  flex: 1;
+  min-width: 0;
+  align-self: center;
+  padding: 1rem 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.banner-title {
+  margin-bottom: 0.25rem;
+  font-size: 1.15rem;
+  color: #FFFFFF;
+}
+
+.banner-image {
+  display: none;
+  width: 240px;
+  height: 160px;
+  object-fit: cover;
+}
+
+@media (min-width: 640px) {
+  .banner-image {
+    display: block;
+  }
+}
+
+.presentation-video {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: var(--radius);
+  background-color: var(--color-navy);
+}
+
+.presentation-note {
+  margin-top: 0.85rem;
+}
+
 /* Listes de notifications, de cours et de tâches */
 .notif-list {
   list-style: none;
@@ -1084,11 +1136,31 @@ table.data-table tfoot td {
 
 .auth-page {
   min-height: 100vh;
+  display: grid;
+  background-color: var(--color-bg);
+}
+
+.auth-visual {
+  display: none;
+}
+
+.auth-panel {
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 1.25rem;
-  background-color: var(--color-bg);
+}
+
+@media (min-width: 900px) {
+  .auth-page {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .auth-visual {
+    display: block;
+    background: #F3F6F5 url("../images/connexion.webp") center bottom / cover no-repeat;
+    border-right: 4px solid var(--color-amber);
+  }
 }
 
 .auth-card {

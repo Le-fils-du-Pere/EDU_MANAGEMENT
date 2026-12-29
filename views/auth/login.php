@@ -19,6 +19,9 @@ $identifierValue = (string) ($oldIdentifier ?? '');
 </head>
 <body>
   <main class="auth-page">
+    <!-- Photo décorative en CSS : non téléchargée sur téléphone -->
+    <div class="auth-visual" aria-hidden="true"></div>
+    <div class="auth-panel">
     <section class="auth-card" aria-labelledby="login-title">
       <p class="form-hint"><?= e($siteName) ?></p>
       <h1 id="login-title" class="auth-title">Connexion</h1>
@@ -70,6 +73,7 @@ $identifierValue = (string) ($oldIdentifier ?? '');
         </div>
       </form>
     </section>
+    </div>
   </main>
 </body>
 </html>
