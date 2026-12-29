@@ -1,0 +1,23 @@
+# Fichiers d'environnement et secrets locaux
+.env
+.env.local
+.env.*.local
+
+# Dépendances éventuelles
+vendor/
+
+# Journaux et fichiers temporaires
+*.log
+storage/logs/*
+!storage/logs/.gitkeep
+
+# Sauvegardes SQL locales (hors schéma et migrations)
+*.dump
+*.sql.gz
+sauvegarde*.sql
+
+# Fichiers système et éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

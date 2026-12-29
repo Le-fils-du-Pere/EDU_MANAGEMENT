@@ -1,0 +1,11 @@
+{
+  "name": "gestion-etablissement",
+  "description": "Application web de pilotage d'un établissement ou centre de formation (PHP 8.4, MySQL, HTML/CSS sans JavaScript).",
+  "type": "project",
+  "require": {
+    "php": "^8.4",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "ext-mbstring": "*"
+  }
+}
